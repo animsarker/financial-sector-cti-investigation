@@ -1,0 +1,33 @@
+CYBER THREAT INTELLIGENCE - IOC ANALYSIS
+=============================================
+
+Total indicators analyzed: 20
+
+Threat category distribution:
+- malware_download: 20
+
+URL status distribution:
+- online: 20
+
+Most frequent URLhaus tags:
+- elf: 14
+- arm: 11
+- hajime: 11
+- honeypot: 11
+- telnet: 11
+- Mozi: 5
+- ua-wget: 3
+- 32-bit: 2
+- mips: 2
+- DEVPOPPER: 1
+
+Methodology:
+- Source: URLhaus public threat intelligence feed.
+- Indicators were selected from online malware_download records.
+- URLs were defanged before analysis.
+- No malicious URLs or payloads were accessed or executed.
+
+Limitations:
+- Analysis is based on a sample of 20 unique-host indicators.
+- URLhaus classifications are source-reported intelligence.
+- Findings do not independently establish malware attribution.

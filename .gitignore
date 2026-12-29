@@ -1,0 +1,4 @@
+data/urlhaus_recent.csv
+__pycache__/
+*.pyc
+.env
