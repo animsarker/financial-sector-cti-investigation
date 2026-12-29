@@ -80,7 +80,7 @@ financial-sector-cti-investigation/
 
 ## Project Status
 
-IOC collection, Python analysis, threat investigations, MITRE ATT&CK mapping and written reporting have been completed. Power BI dashboard development and final repository verification remain.
+IOC collection, Python analysis, threat investigations, MITRE ATT&CK mapping, Power BI dashboard development and repository publication have been completed. The project demonstrates an end-to-end entry-level CTI investigation workflow using publicly available threat intelligence.
 
 ## Data Source
 
